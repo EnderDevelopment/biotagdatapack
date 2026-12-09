@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "environmental:fir_grove",
+    "environmental:fir_taiga",
+    "environmental:frozen_fir_taiga",
+    "environmental:muskeg"
+  ]
+}

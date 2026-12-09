@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "environmental:marsh",
+    "environmental:mushroom_fields"
+  ]
+}

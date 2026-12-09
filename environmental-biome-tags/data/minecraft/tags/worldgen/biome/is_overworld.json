@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "environmental:bayou",
+    "environmental:dunes",
+    "environmental:fir_grove",
+    "environmental:fir_taiga",
+    "environmental:frozen_fir_taiga",
+    "environmental:muskeg",
+    "environmental:marsh",
+    "environmental:mushroom_fields"
+  ]
+}
